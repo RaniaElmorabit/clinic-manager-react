@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { useDispatch } from 'react-redux';
 import { closeModal } from '../redux/modalSlice';
 
-// Petite fenêtre centrée, fond flou. Fermeture: bouton de fermeture, clic dehors ou touche Échap.
 function Modal({ title, children }) {
     const dispatch = useDispatch();
 
@@ -25,7 +24,6 @@ function Modal({ title, children }) {
     );
 }
 
-// Contenu "Confirmer la suppression" à mettre dans <Modal>
 export function ConfirmDelete({ message, onConfirm }) {
     const dispatch = useDispatch();
     return (
