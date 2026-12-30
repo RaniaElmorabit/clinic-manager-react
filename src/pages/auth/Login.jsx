@@ -1,7 +1,7 @@
 import {useEffect,useState} from 'react';
 import {useDispatch,useSelector} from 'react-redux';
 import {Link,useNavigate} from 'react-router-dom';
-import {clearMessages,login} from '.././redux/authSlice';
+import {clearMessages,login} from '../../redux/authSlice';
 
 function Login(){
     const dispatch=useDispatch();
