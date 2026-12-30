@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { Link, useNavigate } from 'react-router-dom';
 import { clearMessages, register } from '../../redux/authSlice';
+import logoIcon from '../../assets/logo-icon.png';
+import logoName from '../../assets/logo-name.png';
 
 function Register() {
     const dispatch = useDispatch();
@@ -40,7 +42,10 @@ function Register() {
     return (
         <div className="auth-page">
             <div className="auth-box">
-                <div className="auth-brand"><span className="brand-dot"></span> ClinicManager</div>
+                <div className="auth-brand">
+                    <img src={logoIcon} alt="" className="auth-logo" />
+                    <img src={logoName} alt="Health care NABD" className="auth-name" />
+                </div>
                 <h1>Créer un compte</h1>
                 <p>Rejoins la plateforme en quelques secondes</p>
                 {(localError || error) && <p className="error-text">{localError || error}</p>}

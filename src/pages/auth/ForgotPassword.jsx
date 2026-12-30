@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { clearMessages, resetPassword } from '../../redux/authSlice';
+import logoIcon from '../../assets/logo-icon.png';
+import logoName from '../../assets/logo-name.png';
 
 function ForgotPassword() {
     const dispatch = useDispatch();
@@ -26,7 +28,10 @@ function ForgotPassword() {
     return (
         <div className="auth-page">
             <div className="auth-box">
-                <div className="auth-brand"><span className="brand-dot"></span> ClinicManager</div>
+                <div className="auth-brand">
+                    <img src={logoIcon} alt="" className="auth-logo" />
+                    <img src={logoName} alt="Health care NABD" className="auth-name" />
+                </div>
                 <h1>Mot de passe oublié</h1>
                 <p>Entre ton email pour recevoir un lien, ou choisis directement un nouveau mot de passe.</p>
                 {(localError || error) && <p className="error-text">{localError || error}</p>}
