@@ -8,7 +8,6 @@ import Modal, { ConfirmDelete } from '../components/Modal';
 const empty = { name: '', age: '', gender: 'Female', phone: '', email: '', address: '' };
 const badgeClass = (s) => s === 'Confirmé' ? 'badge-success' : s === 'En attente' ? 'badge-warning' : 'badge-error';
 
-// Formulaire (ajout / modification)
 function PatientForm({ initial, onSave }) {
     const dispatch = useDispatch();
     const [form, setForm] = useState(initial || empty);
@@ -48,7 +47,6 @@ function PatientForm({ initial, onSave }) {
     );
 }
 
-// Fiche détaillée (modal "Voir")
 function PatientDetails({ patient }) {
     const dispatch = useDispatch();
     const doctors = useSelector((state) => state.doctors);

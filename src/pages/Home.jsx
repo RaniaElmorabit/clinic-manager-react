@@ -14,7 +14,6 @@ function Home() {
     return (
         <>
             <section className="hero">
-                {/* Logo 3D: plusieurs copies empilées en profondeur */}
                 <div className="logo3d" aria-hidden="true">
                     <div className="logo3d-body">
                         {Array.from({ length: 18 }, (_, i) => (

@@ -15,7 +15,6 @@ import Patients from '../pages/Patients';
 import Doctors from '../pages/Doctors';
 import Appointments from '../pages/Appointments';
 
-// Pages publiques: Navbar + Footer
 function PublicLayout() {
     return (
         <div className="app">
@@ -26,7 +25,6 @@ function PublicLayout() {
     );
 }
 
-// Pages privées: Navbar + Sidebar + Footer (login obligatoire)
 function PrivateLayout() {
     const { isAuthenticated } = useSelector((state) => state.auth);
     if (!isAuthenticated) return <Navigate to="/login" replace />;

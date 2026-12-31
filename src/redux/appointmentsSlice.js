@@ -1,6 +1,5 @@
 import { createSlice } from '@reduxjs/toolkit';
 
-// status: "Confirmé" | "En attente" | "Annulé"
 const initialState = [
     { id: 1, patientId: 1, doctorId: 1, date: "2027-01-05", time: "09:30", status: "Confirmé" },
     { id: 2, patientId: 2, doctorId: 2, date: "2027-01-06", time: "11:00", status: "En attente" }
