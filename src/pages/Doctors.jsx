@@ -47,7 +47,6 @@ function DoctorForm({ initial, onSave }) {
                         <option value="Urologie">Urologie</option>
                     </select>
             </div>
-                <div className="field"><label>Spécialité</label><input name="specialty" value={form.specialty} onChange={handleChange} /></div>
                 <div className="field"><label>Téléphone</label><input name="phone" value={form.phone} onChange={handleChange} /></div>
                 <div className="field"><label>Email</label><input name="email" type="email" value={form.email} onChange={handleChange} /></div>
             </div>
