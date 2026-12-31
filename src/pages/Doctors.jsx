@@ -20,7 +20,12 @@ function DoctorForm({ initial, onSave }) {
             setError('Nom et spécialité sont obligatoires.');
             return;
         }
-        onSave(form);
+        onSave({
+        ...form,
+        name: form.name.trim().toLowerCase().startsWith('dr.')
+            ? form.name.trim()
+            : `Dr. ${form.name.trim()}`
+                });
     };
 
     return (
