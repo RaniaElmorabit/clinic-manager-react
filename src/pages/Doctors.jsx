@@ -28,6 +28,25 @@ function DoctorForm({ initial, onSave }) {
             {error && <p className="error-text">{error}</p>}
             <div className="form-grid">
                 <div className="field"><label>Nom</label><input name="name" value={form.name} onChange={handleChange} autoFocus /></div>
+                <div className="field">
+                    <label>Spécialité</label>
+                    <select name="specialty" value={form.specialty} onChange={handleChange}>
+                        <option value="">-- Choisir une spécialité --</option>
+                        <option value="Médecine générale">Médecine générale</option>
+                        <option value="Cardiologie">Cardiologie</option>
+                        <option value="Pédiatrie">Pédiatrie</option>
+                        <option value="Dermatologie">Dermatologie</option>
+                        <option value="Neurologie">Neurologie</option>
+                        <option value="Gynécologie">Gynécologie</option>
+                        <option value="Ophtalmologie">Ophtalmologie</option>
+                        <option value="Psychiatrie">Psychiatrie</option>
+                        <option value="Orthopédie">Orthopédie</option>
+                        <option value="Radiologie">Radiologie</option>
+                        <option value="Endocrinologie">Endocrinologie</option>
+                        <option value="ORL">ORL</option>
+                        <option value="Urologie">Urologie</option>
+                    </select>
+            </div>
                 <div className="field"><label>Spécialité</label><input name="specialty" value={form.specialty} onChange={handleChange} /></div>
                 <div className="field"><label>Téléphone</label><input name="phone" value={form.phone} onChange={handleChange} /></div>
                 <div className="field"><label>Email</label><input name="email" type="email" value={form.email} onChange={handleChange} /></div>
