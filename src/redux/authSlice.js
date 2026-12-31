@@ -26,7 +26,7 @@ const authSlice=createSlice({
             );
             if (found) {
                 state.user={id:found.id,name:found.name,email:found.email};
-                state.isAuthentified=true;
+                state.isAuthenticated=true;
                 state.error=null;
             } else{
                 state.error="Wrong email or password";
@@ -37,7 +37,7 @@ const authSlice=createSlice({
             const {name,email,password} = action.payload;
             const exists = state.users.filter((u)=>u.email === email.trim());
 
-            if(exists>0){
+            if(exists.length>0){
                 state.error="Email already used";
                 return;
             }
