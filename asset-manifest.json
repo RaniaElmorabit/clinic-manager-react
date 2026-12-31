@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/clinic-manager-react/static/css/main.d877cc22.css",
+    "main.js": "/clinic-manager-react/static/js/main.a91848c7.js",
+    "static/js/453.5e0b95cc.chunk.js": "/clinic-manager-react/static/js/453.5e0b95cc.chunk.js",
+    "static/media/bootstrap-icons.woff?": "/clinic-manager-react/static/media/bootstrap-icons.7f1b72aed11d638e7d5a.woff",
+    "static/media/bootstrap-icons.woff2?": "/clinic-manager-react/static/media/bootstrap-icons.78be1a7fd85891ea64a5.woff2",
+    "static/media/logo-icon.png": "/clinic-manager-react/static/media/logo-icon.24743609e051f9c7c872.png",
+    "static/media/logo-name.png": "/clinic-manager-react/static/media/logo-name.9a502af470ca89ac13e0.png",
+    "index.html": "/clinic-manager-react/index.html",
+    "main.d877cc22.css.map": "/clinic-manager-react/static/css/main.d877cc22.css.map",
+    "main.a91848c7.js.map": "/clinic-manager-react/static/js/main.a91848c7.js.map",
+    "453.5e0b95cc.chunk.js.map": "/clinic-manager-react/static/js/453.5e0b95cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d877cc22.css",
+    "static/js/main.a91848c7.js"
+  ]
+}
